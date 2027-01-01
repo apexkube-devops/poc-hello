@@ -1,4 +1,4 @@
-# poc-template
+# poc-hello
 
 Starter for proof-of-concept apps in `apexkube-devops`: a FastAPI API with a simple
 web page, tests, a container image, and a pipeline that deploys to the homelab
