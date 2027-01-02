@@ -31,7 +31,7 @@ spec:
             # Filled by the configmap component.
             - configMapRef: { name: app-config, optional: true }
           readinessProbe:
-            httpGet: { path: /not-there, port: http }
+            httpGet: { path: /healthz, port: http }
             periodSeconds: 5
           livenessProbe:
             httpGet: { path: /healthz, port: http }
